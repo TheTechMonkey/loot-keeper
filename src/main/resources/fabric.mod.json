@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "lootkeeper",
+  "version": "${version}",
+  "name": "Loot Keeper",
+  "description": "Per-player loot for naturally generated chests, barrels, shulker boxes, dispensers, pots, suspicious sand and gravel, minecarts and boats. Loot containers can't be broken for everyone, and each player sees which ones they've looted. Based on SlashLoot by The Block Academy.",
+  "authors": ["TechMonkey"],
+  "contributors": ["The Block Academy (SlashLoot)"],
+  "contact": {
+    "sources": "https://github.com/TheTechMonkey/loot-keeper"
+  },
+  "license": "CC-BY-4.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.techmonkey.lootkeeper.LootKeeper"],
+    "client": ["com.techmonkey.lootkeeper.client.LootKeeperClient"]
+  },
+  "mixins": [
+    "lootkeeper.mixins.json",
+    {
+      "config": "lootkeeper.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "minecraft": "~26.4",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.169.3",
+    "java": ">=25"
+  },
+  "breaks": {
+    "slashloot": "*",
+    "lootr": "*"
+  }
+}

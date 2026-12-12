@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "lootkeeper_selftest",
+  "version": "1.0.0",
+  "name": "Loot Keeper self-test (dev only)",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.techmonkey.lootkeeper.selftest.LootKeeperSelfTest"],
+    "client": ["com.techmonkey.lootkeeper.selftest.LootKeeperSelfTestClient"]
+  },
+  "depends": {
+    "lootkeeper": "*"
+  }
+}
