@@ -13,5 +13,5 @@ Loot Keeper is released under the same license. SlashLoot and The Block Academy 
 - Removed the import of loot data from other per-player loot mods, the pre-rename save and config migration, and the Cobblemon gilded chest support.
 - Added per-player loot for suspicious sand and gravel, and for dispensers and droppers that generate with loot.
 - Added break protection: loot containers can't be mined normally; sneaking breaks one and drops only your own loot. Explosions leave them standing.
-- Added a looted marker: loot chests and shulker boxes are tinted gold until you open them, and containers you haven't looted give off sparkles. Trial chamber vaults sparkle until you've claimed them. Players install the mod for this; the marker is drawn on each player's own game.
+- Added a looted marker: loot chests and shulker boxes are tinted gold until you open them, and containers you haven't looted glow. Trial chamber vaults glow until you've claimed them. Players install the mod for this; the marker is drawn on each player's own game.
 - The open animation is always passed to the real container (the `delegateContainerAnimation` and `playOpenCloseSounds` options are gone).

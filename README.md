@@ -27,8 +27,8 @@ Containers you place yourself are never touched. Hoppers can't pull from loot co
 
 ## Looted marker
 
-- **Loot chests and shulker boxes** are tinted gold until you open them, then look normal.
-- **Anything you haven't looted yet sparkles:** chests, barrels, shulker boxes, dispensers, pots, suspicious sand and gravel, loot minecarts and boats, and vaults you haven't claimed.
+- **Anything you haven't looted yet glows**, drawn at full brightness however dark it is: chests, barrels, shulker boxes, dispensers, pots, suspicious sand and gravel, loot minecarts and boats, and vaults you haven't claimed. It looks normal once you've looted it.
+- **Loot chests and shulker boxes** are also tinted gold until you open them.
 
 The marker is per player: you see your own state, not anyone else's.
 

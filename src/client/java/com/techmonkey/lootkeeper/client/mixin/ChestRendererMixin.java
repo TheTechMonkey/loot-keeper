@@ -21,13 +21,16 @@ import com.techmonkey.lootkeeper.client.ClientMarkers;
 import com.techmonkey.lootkeeper.client.LootTintState;
 import com.techmonkey.lootkeeper.client.RenderTint;
 
-/** Tints loot chests gold until this player opens them, blue after. */
+/** Loot chests glow gold until this player opens them. */
 @Mixin(ChestRenderer.class)
 public abstract class ChestRendererMixin {
     @Inject(method = "extractRenderState(Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/client/renderer/blockentity/state/ChestRenderState;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/client/renderer/feature/ModelFeatureRenderer$CrumblingOverlay;)V", at = @At("TAIL"))
     private void lootkeeper$extractTint(BlockEntity chest, ChestRenderState state, float partialTicks, Vec3 cameraPosition,
             ModelFeatureRenderer.@Nullable CrumblingOverlay breakProgress, CallbackInfo ci) {
         ((LootTintState) state).lootkeeper$setTint(chest.getLevel() == null ? ClientMarkers.NO_TINT : ClientMarkers.tintFor(chest.getBlockPos()));
+        if (((LootTintState) state).lootkeeper$tint() != ClientMarkers.NO_TINT) {
+            state.lightCoords = ClientMarkers.FULL_BRIGHT;
+        }
     }
 
     @Inject(method = "submit(Lnet/minecraft/client/renderer/blockentity/state/ChestRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;Lnet/minecraft/client/renderer/state/level/CameraRenderState;)V", at = @At("HEAD"))

@@ -4,8 +4,10 @@
   "package": "com.techmonkey.lootkeeper.client.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": [
+    "BlockEntityRenderStateMixin",
     "ChestRendererMixin",
     "ChestRenderStateMixin",
+    "EntityRendererMixin",
     "ShulkerBoxRendererMixin",
     "ShulkerBoxRenderStateMixin"
   ],

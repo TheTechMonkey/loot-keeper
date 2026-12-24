@@ -21,7 +21,7 @@ import com.techmonkey.lootkeeper.mixin.VaultServerDataAccessor;
 import com.techmonkey.lootkeeper.store.LootKeeperState;
 
 /**
- * Tells each player which loot containers they've looted, for the gold/blue tint and the sparkles.
+ * Tells each player which loot containers they've looted, so the ones they haven't can glow.
  * Every loot container in a chunk is sent with the chunk; one is re-sent when the player opens or
  * claims it. Players without Loot Keeper installed are skipped.
  */
